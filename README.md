@@ -26,3 +26,10 @@ Type `update` in the container console. Take a Proxmox snapshot or backup first.
 ## Credits
 
 Built on [community-scripts](https://github.com/community-scripts/ProxmoxVE), originally created by tteck.
+
+## Disclaimer
+
+This script is provided "as is", without warranty of any kind. Use it at your own risk.
+The author is not responsible for any damage, data loss, downtime or security issue
+resulting from its use. Review the script before running it, and back up your
+Proxmox host and containers first.
