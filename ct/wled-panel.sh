@@ -55,6 +55,8 @@ function update_script() {
 start
 build_container
 description
+TAG_LIST=$(pct config "$CTID" | awk '/^tags:/{print $2}' | tr ';' '\n' | grep -vx community-script | paste -sd';' -)
+pct set "$CTID" --tags "$TAG_LIST"
 
 msg_ok "Completed successfully!\n"
 echo -e "${CREATING}${GN}${APP} setup has been successfully initialized!${CL}"
