@@ -33,3 +33,5 @@ This script is provided "as is", without warranty of any kind. Use it at your ow
 The author is not responsible for any damage, data loss, downtime or security issue
 resulting from its use. Review the script before running it, and back up your
 Proxmox host and containers first.
+
+Written with help from Claude (Anthropic).
